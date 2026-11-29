@@ -10,3 +10,11 @@ Use the layout of `cozy-cafe/index.html` for game pages. Game content must be sp
 - Verify 31 keys, eight nonempty paragraphs per language, Arabic/Hebrew direction and static HTML fallback after edits.
 
 Reuse this specification for future Agentik Studio games.
+
+## Arrows Ghost page (arrows-ghost-puzzle)
+
+This page uses a different structure than the eight-paragraph rule above: it mirrors the Google Play listing.
+
+- `texts[lang]` is an array of 25 strings: 0 short description, 1 lead, then heading/paragraph pairs (How to play, Ghost arrows, Endless puzzles), four booster lines, Combos and daily quests, Play at your own pace, 17 ads/purchases line, 18-24 the "guide" heading and six steps.
+- The Russian texts must stay identical to the live Google Play listing. The H1 is localized only where the Play title is known (`titles`, currently `ru`).
+- The static English HTML in `#full-description` is pre-rendered from the same data; keep it in sync when `texts.en` changes.
