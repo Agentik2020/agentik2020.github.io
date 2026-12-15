@@ -1,3 +1,5 @@
+OWNERDOMAIN=agentik2020.github.io
+
 google.com, pub-2457297774080204, DIRECT, f08c47fec0942fa0
 vungle.com, 6b213c69534cefa69b8ef0f6, DIRECT, c107d686becd2d77
 liftoff.ai,6b213c69534cefa69b8ef0f6,DIRECT,c107d686becd2d77
