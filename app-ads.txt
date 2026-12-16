@@ -540,3 +540,5 @@ video.unrulymedia.com, 703273072, RESELLER
 video.unrulymedia.com, 201313863, RESELLER
 
 ironsrc.com, 711185, DIRECT
+
+facebook.com, 1506151891612729, RESELLER, c3e20eee3f780d68
