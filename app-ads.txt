@@ -1220,4 +1220,4 @@ bold-win.com, 1145, RESELLER, 71746737d0bab951
 rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 
 # Arrows Ghost: Puzzle Game - Meta Audience Network
-facebook.com, 1491164703127175, DIRECT, c3e20eee3f780d68
+facebook.com, 1506151891612729, DIRECT, c3e20eee3f780d68
